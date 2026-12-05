@@ -1,15 +1,5 @@
 [
   {
-    "ran_at": "2026-11-05T08:16:50.873Z",
-    "api_calls_this_run": 58,
-    "rate_limit_remaining": 42,
-    "rate_limit_reset": "2026-11-05T08:16:50Z",
-    "tier": "free",
-    "successful": 58,
-    "failed": 0,
-    "skipped": 0
-  },
-  {
     "ran_at": "2026-11-06T08:15:46.070Z",
     "api_calls_this_run": 58,
     "rate_limit_remaining": 95,
@@ -294,6 +284,16 @@
     "api_calls_this_run": 58,
     "rate_limit_remaining": 42,
     "rate_limit_reset": "2026-12-04T08:14:39Z",
+    "tier": "free",
+    "successful": 58,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "ran_at": "2026-12-05T08:13:41.066Z",
+    "api_calls_this_run": 58,
+    "rate_limit_remaining": 42,
+    "rate_limit_reset": "2026-12-05T08:13:40Z",
     "tier": "free",
     "successful": 58,
     "failed": 0,
