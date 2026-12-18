@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:13:47.825Z",
+  "updated_at": "2026-12-18T08:12:52.965Z",
   "stats": {
     "successful": 58,
     "failed": 0,
@@ -14,12 +14,12 @@
       "platform": "Steam",
       "main_character": "Feng",
       "rank_name": "God of Destruction VII",
-      "tekken_power": 517299,
+      "tekken_power": 517493,
       "current_character": "Feng",
-      "secondary_character": "Shaheen",
+      "secondary_character": "Jin",
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-16T05:22:32Z",
+      "last_seen": "2026-12-16T23:03:37Z",
       "source": "api"
     },
     {
@@ -33,7 +33,7 @@
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-15T23:03:14Z",
+      "last_seen": "2026-12-17T01:19:00Z",
       "source": "api"
     },
     {
@@ -57,12 +57,12 @@
       "platform": "Steam",
       "main_character": "Jin",
       "rank_name": "God of Destruction VII",
-      "tekken_power": 460689,
+      "tekken_power": 461436,
       "current_character": "Jin",
       "secondary_character": "Heihachi",
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-14T23:53:20Z",
+      "last_seen": "2026-12-16T17:40:53Z",
       "source": "api",
       "known_name": "Stagger Lee"
     },
@@ -89,10 +89,10 @@
       "rank_name": "God of Destruction VI",
       "tekken_power": 479884,
       "current_character": "Lars",
-      "secondary_character": "Kunimitsu",
-      "tertiary_character": "Hwoarang",
+      "secondary_character": null,
+      "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-15T05:20:24Z",
+      "last_seen": "2026-12-16T23:32:12Z",
       "source": "api"
     },
     {
@@ -101,12 +101,12 @@
       "platform": "Steam",
       "main_character": "Law",
       "rank_name": "God of Destruction VI",
-      "tekken_power": 470723,
+      "tekken_power": 472671,
       "current_character": "Law",
       "secondary_character": "Lee",
       "tertiary_character": "Fahkumram",
       "last_updated": null,
-      "last_seen": "2026-12-15T15:36:06Z",
+      "last_seen": "2026-12-17T08:09:19Z",
       "source": "api",
       "known_name": "BewareIIIusion"
     },
@@ -194,7 +194,7 @@
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-16T01:51:17Z",
+      "last_seen": "2026-12-17T00:06:56Z",
       "source": "api",
       "known_name": "T0mbstone"
     },
@@ -224,7 +224,7 @@
       "secondary_character": "Miary Zo",
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-16T06:33:55Z",
+      "last_seen": "2026-12-17T07:58:57Z",
       "source": "api",
       "known_name": "ItsSyrixTT"
     },
@@ -236,11 +236,11 @@
       "rank_name": "God of Destruction V",
       "tekken_power": 410047,
       "current_character": "Azucena",
-      "secondary_character": "Eddy",
-      "tertiary_character": "Zafina",
+      "secondary_character": "Zafina",
+      "tertiary_character": "Eddy",
       "show_tertiary": true,
       "last_updated": null,
-      "last_seen": "2026-12-16T06:31:19Z",
+      "last_seen": "2026-12-17T06:37:13Z",
       "source": "api",
       "known_name": "Mason Reigns"
     },
@@ -255,7 +255,7 @@
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-16T03:47:03Z",
+      "last_seen": "2026-12-17T06:29:53Z",
       "source": "api",
       "known_name": "B.I.A | smak2"
     },
@@ -265,12 +265,12 @@
       "platform": "Steam",
       "main_character": "Kazuya",
       "rank_name": "God of Destruction V",
-      "tekken_power": 402653,
+      "tekken_power": 402298,
       "current_character": "Kazuya",
-      "secondary_character": "Heihachi",
+      "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-10T18:54:38Z",
+      "last_seen": "2026-12-17T00:02:08Z",
       "source": "api"
     },
     {
@@ -327,7 +327,7 @@
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-16T01:06:38Z",
+      "last_seen": "2026-12-16T22:49:33Z",
       "source": "api",
       "known_name": "DJSymphix"
     },
@@ -386,7 +386,7 @@
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-15T04:19:44Z",
+      "last_seen": "2026-12-16T11:33:00Z",
       "source": "api"
     },
     {
@@ -453,12 +453,12 @@
       "platform": "Xbox",
       "main_character": "Armor King",
       "rank_name": "God of Destruction IV",
-      "tekken_power": 385935,
+      "tekken_power": 386176,
       "current_character": "Armor King",
       "secondary_character": "Raven",
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-16T06:38:05Z",
+      "last_seen": "2026-12-17T06:12:29Z",
       "source": "api",
       "known_name": "Dojo337xstaunch"
     },
@@ -532,7 +532,7 @@
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-15T03:02:10Z",
+      "last_seen": "2026-12-17T07:55:25Z",
       "source": "api"
     },
     {
@@ -546,7 +546,7 @@
       "secondary_character": "Feng",
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-15T13:19:01Z",
+      "last_seen": "2026-12-16T13:48:06Z",
       "source": "api"
     },
     {
@@ -560,7 +560,7 @@
       "secondary_character": "Roger Jr.",
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-13T21:04:33Z",
+      "last_seen": "2026-12-17T01:30:49Z",
       "source": "api",
       "known_name": "Dojo337Jakarogo"
     },
@@ -603,9 +603,9 @@
       "tekken_power": 388630,
       "current_character": "Clive",
       "secondary_character": "Kunimitsu",
-      "tertiary_character": "Leroy",
+      "tertiary_character": "Armor King",
       "last_updated": null,
-      "last_seen": "2026-12-13T21:06:36Z",
+      "last_seen": "2026-12-16T21:06:12Z",
       "source": "api"
     },
     {
