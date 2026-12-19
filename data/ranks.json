@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:12:52.965Z",
+  "updated_at": "2026-12-19T08:12:07.671Z",
   "stats": {
     "successful": 58,
     "failed": 0,
@@ -16,10 +16,10 @@
       "rank_name": "God of Destruction VII",
       "tekken_power": 517493,
       "current_character": "Feng",
-      "secondary_character": "Jin",
-      "tertiary_character": null,
+      "secondary_character": "Claudio",
+      "tertiary_character": "Jin",
       "last_updated": null,
-      "last_seen": "2026-12-16T23:03:37Z",
+      "last_seen": "2026-12-17T17:19:01Z",
       "source": "api"
     },
     {
@@ -72,12 +72,12 @@
       "platform": "Playstation",
       "main_character": "Nina",
       "rank_name": "God of Destruction VI",
-      "tekken_power": 484693,
+      "tekken_power": 484118,
       "current_character": "Nina",
       "secondary_character": "Leo",
       "tertiary_character": "Zafina",
       "last_updated": null,
-      "last_seen": "2026-12-14T01:53:47Z",
+      "last_seen": "2026-12-17T11:58:37Z",
       "source": "api",
       "known_name": "kevvbmm"
     },
@@ -87,12 +87,12 @@
       "platform": "Xbox",
       "main_character": "Lars",
       "rank_name": "God of Destruction VI",
-      "tekken_power": 479884,
+      "tekken_power": 483668,
       "current_character": "Lars",
-      "secondary_character": null,
+      "secondary_character": "Azucena",
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-16T23:32:12Z",
+      "last_seen": "2026-12-18T00:55:59Z",
       "source": "api"
     },
     {
@@ -101,12 +101,12 @@
       "platform": "Steam",
       "main_character": "Law",
       "rank_name": "God of Destruction VI",
-      "tekken_power": 472671,
+      "tekken_power": 473647,
       "current_character": "Law",
-      "secondary_character": "Lee",
-      "tertiary_character": "Fahkumram",
+      "secondary_character": null,
+      "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-17T08:09:19Z",
+      "last_seen": "2026-12-18T08:09:10Z",
       "source": "api",
       "known_name": "BewareIIIusion"
     },
@@ -116,12 +116,12 @@
       "platform": "Steam",
       "main_character": "Shaheen",
       "rank_name": "God of Destruction VI",
-      "tekken_power": 454178,
+      "tekken_power": 454112,
       "current_character": "Shaheen",
       "secondary_character": "Dragunov",
       "tertiary_character": "Lee",
       "last_updated": null,
-      "last_seen": "2026-11-24T03:18:54Z",
+      "last_seen": "2026-12-17T23:22:43Z",
       "source": "api"
     },
     {
@@ -145,12 +145,12 @@
       "platform": "Playstation",
       "main_character": "Jack-8",
       "rank_name": "God of Destruction VI",
-      "tekken_power": 447581,
+      "tekken_power": 447921,
       "current_character": "Jack-8",
       "secondary_character": "Feng",
       "tertiary_character": "Fahkumram",
       "last_updated": null,
-      "last_seen": "2026-12-15T16:03:36Z",
+      "last_seen": "2026-12-17T17:26:35Z",
       "source": "api",
       "known_name": "HBR_T5dr"
     },
@@ -165,7 +165,7 @@
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-16T05:35:21Z",
+      "last_seen": "2026-12-18T00:08:13Z",
       "source": "api",
       "known_name": "TVDeliriumheart"
     },
@@ -180,7 +180,7 @@
       "secondary_character": "Alisa",
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-16T00:38:00Z",
+      "last_seen": "2026-12-17T23:09:21Z",
       "source": "api"
     },
     {
@@ -209,7 +209,7 @@
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-05T17:56:39Z",
+      "last_seen": "2026-12-18T04:46:58Z",
       "source": "api",
       "known_name": "NO Juice"
     },
@@ -240,7 +240,7 @@
       "tertiary_character": "Eddy",
       "show_tertiary": true,
       "last_updated": null,
-      "last_seen": "2026-12-17T06:37:13Z",
+      "last_seen": "2026-12-17T20:12:55Z",
       "source": "api",
       "known_name": "Mason Reigns"
     },
@@ -255,7 +255,7 @@
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-17T06:29:53Z",
+      "last_seen": "2026-12-17T23:09:21Z",
       "source": "api",
       "known_name": "B.I.A | smak2"
     },
@@ -322,12 +322,12 @@
       "platform": "Steam",
       "main_character": "Fahkumram",
       "rank_name": "God of Destruction V",
-      "tekken_power": 394453,
+      "tekken_power": 394586,
       "current_character": "Fahkumram",
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-16T22:49:33Z",
+      "last_seen": "2026-12-17T22:42:29Z",
       "source": "api",
       "known_name": "DJSymphix"
     },
@@ -386,7 +386,7 @@
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-16T11:33:00Z",
+      "last_seen": "2026-12-17T23:54:00Z",
       "source": "api"
     },
     {
@@ -453,12 +453,12 @@
       "platform": "Xbox",
       "main_character": "Armor King",
       "rank_name": "God of Destruction IV",
-      "tekken_power": 386176,
+      "tekken_power": 385224,
       "current_character": "Armor King",
       "secondary_character": "Raven",
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-17T06:12:29Z",
+      "last_seen": "2026-12-18T04:19:53Z",
       "source": "api",
       "known_name": "Dojo337xstaunch"
     },
@@ -532,7 +532,7 @@
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-17T07:55:25Z",
+      "last_seen": "2026-12-18T08:09:07Z",
       "source": "api"
     },
     {
@@ -560,7 +560,7 @@
       "secondary_character": "Roger Jr.",
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-17T01:30:49Z",
+      "last_seen": "2026-12-18T04:12:52Z",
       "source": "api",
       "known_name": "Dojo337Jakarogo"
     },
@@ -630,10 +630,10 @@
       "rank_name": "God of Destruction II",
       "tekken_power": 376873,
       "current_character": "Reina",
-      "secondary_character": "Heihachi",
+      "secondary_character": "Steve",
       "tertiary_character": "Jin",
       "last_updated": null,
-      "last_seen": "2026-12-15T09:18:41Z",
+      "last_seen": "2026-12-17T21:41:13Z",
       "source": "api",
       "known_name": "TH|7sev.ens"
     },
@@ -721,7 +721,7 @@
       "secondary_character": "Reina",
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-16T04:18:03Z",
+      "last_seen": "2026-12-18T00:05:18Z",
       "source": "api"
     },
     {
@@ -821,7 +821,7 @@
       "secondary_character": "Devil Jin",
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-13T20:50:24Z",
+      "last_seen": "2026-12-17T20:53:50Z",
       "source": "api",
       "known_name": "Jedah"
     },
