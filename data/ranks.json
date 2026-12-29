@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:16:04.528Z",
+  "updated_at": "2026-12-29T08:14:08.619Z",
   "stats": {
     "successful": 58,
     "failed": 0,
@@ -14,12 +14,12 @@
       "platform": "Steam",
       "main_character": "Feng",
       "rank_name": "God of Destruction VII",
-      "tekken_power": 521193,
+      "tekken_power": 520410,
       "current_character": "Feng",
       "secondary_character": "Shaheen",
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-27T06:05:30Z",
+      "last_seen": "2026-12-28T05:33:18Z",
       "source": "api"
     },
     {
@@ -28,12 +28,12 @@
       "platform": "Playstation",
       "main_character": "Jun",
       "rank_name": "God of Destruction VII",
-      "tekken_power": 503061,
+      "tekken_power": 504334,
       "current_character": "Jun",
-      "secondary_character": null,
-      "tertiary_character": null,
+      "secondary_character": "Kuma",
+      "tertiary_character": "Bob",
       "last_updated": null,
-      "last_seen": "2026-12-26T03:02:58Z",
+      "last_seen": "2026-12-28T04:00:24Z",
       "source": "api"
     },
     {
@@ -101,12 +101,12 @@
       "platform": "Steam",
       "main_character": "Law",
       "rank_name": "God of Destruction VI",
-      "tekken_power": 473339,
+      "tekken_power": 472362,
       "current_character": "Law",
-      "secondary_character": "Bryan",
-      "tertiary_character": null,
+      "secondary_character": "Fahkumram",
+      "tertiary_character": "Lee",
       "last_updated": null,
-      "last_seen": "2026-12-27T08:14:07Z",
+      "last_seen": "2026-12-28T08:12:52Z",
       "source": "api",
       "known_name": "BewareIIIusion"
     },
@@ -162,12 +162,28 @@
       "rank_name": "God of Destruction VI",
       "tekken_power": 430525,
       "current_character": "Raven",
-      "secondary_character": "Bob",
+      "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-26T02:06:01Z",
+      "last_seen": "2026-12-28T00:50:41Z",
       "source": "api",
       "known_name": "TVDeliriumheart"
+    },
+    {
+      "tekken_id": "3Mtn7ghBHrdQ",
+      "player_tag": "Oishimari",
+      "platform": "Playstation",
+      "main_character": "Azucena",
+      "rank_name": "God of Destruction VI",
+      "tekken_power": 411975,
+      "current_character": "Azucena",
+      "secondary_character": "Zafina",
+      "tertiary_character": "Eddy",
+      "show_tertiary": true,
+      "last_updated": "2026-12-28T05:38:33Z",
+      "last_seen": "2026-12-28T05:53:32Z",
+      "source": "api",
+      "known_name": "Mason Reigns"
     },
     {
       "tekken_id": "5j2gTqJrEbyr",
@@ -214,22 +230,6 @@
       "known_name": "NO Juice"
     },
     {
-      "tekken_id": "3Mtn7ghBHrdQ",
-      "player_tag": "Oishimari",
-      "platform": "Playstation",
-      "main_character": "Azucena",
-      "rank_name": "God of Destruction V",
-      "tekken_power": 411973,
-      "current_character": "Azucena",
-      "secondary_character": "Zafina",
-      "tertiary_character": "Eddy",
-      "show_tertiary": true,
-      "last_updated": null,
-      "last_seen": "2026-12-25T20:50:23Z",
-      "source": "api",
-      "known_name": "Mason Reigns"
-    },
-    {
       "tekken_id": "2DEhtt4Yndfj",
       "player_tag": "ItsSyrix",
       "platform": "Steam",
@@ -240,7 +240,7 @@
       "secondary_character": "Miary Zo",
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-26T23:15:01Z",
+      "last_seen": "2026-12-28T06:33:36Z",
       "source": "api",
       "known_name": "ItsSyrixTT"
     },
@@ -255,7 +255,7 @@
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-26T23:12:03Z",
+      "last_seen": "2026-12-27T23:14:19Z",
       "source": "api",
       "known_name": "deadoralive"
     },
@@ -279,12 +279,12 @@
       "platform": "Playstation",
       "main_character": "Raven",
       "rank_name": "God of Destruction V",
-      "tekken_power": 400176,
+      "tekken_power": 400946,
       "current_character": "Raven",
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-27T07:02:49Z",
+      "last_seen": "2026-12-28T02:27:18Z",
       "source": "api"
     },
     {
@@ -400,7 +400,7 @@
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-26T22:57:16Z",
+      "last_seen": "2026-12-28T01:24:56Z",
       "source": "api"
     },
     {
@@ -409,12 +409,12 @@
       "platform": "Steam",
       "main_character": "Miary Zo",
       "rank_name": "God of Destruction IV",
-      "tekken_power": 402491,
+      "tekken_power": 400438,
       "current_character": "Miary Zo",
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-27T06:14:39Z",
+      "last_seen": "2026-12-28T04:29:23Z",
       "source": "api",
       "known_name": "B.I.A. | nyft"
     },
@@ -517,7 +517,7 @@
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-14T05:33:41Z",
+      "last_seen": "2026-12-28T02:27:10Z",
       "source": "api",
       "known_name": "Rawpotential"
     },
@@ -546,7 +546,7 @@
       "secondary_character": "Hwoarang",
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-26T23:30:51Z",
+      "last_seen": "2026-12-28T02:26:55Z",
       "source": "api"
     },
     {
@@ -560,7 +560,7 @@
       "secondary_character": "Roger Jr.",
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-27T08:11:24Z",
+      "last_seen": "2026-12-27T09:05:45Z",
       "source": "api",
       "known_name": "Dojo337Jakarogo"
     },
@@ -603,9 +603,9 @@
       "tekken_power": 388630,
       "current_character": "Clive",
       "secondary_character": "Kunimitsu",
-      "tertiary_character": "Victor",
+      "tertiary_character": "Armor King",
       "last_updated": null,
-      "last_seen": "2026-12-24T01:58:03Z",
+      "last_seen": "2026-12-28T01:37:34Z",
       "source": "api"
     },
     {
@@ -692,7 +692,7 @@
       "secondary_character": null,
       "tertiary_character": null,
       "last_updated": null,
-      "last_seen": "2026-12-26T23:30:51Z",
+      "last_seen": "2026-12-27T19:44:27Z",
       "source": "api",
       "known_name": "Just CO"
     },
